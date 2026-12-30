@@ -1,6 +1,7 @@
 import OMAReductions.R_CollatzConjecture_collatz_conjecture_R1_H2_R1_H3_R3_H3_R2_H2_R1
 
 -- Step CollatzConjecture.collatz_conjecture.R1.H2.R1.H3.R3.H3.R2.H2.R1.H1: hypothesis H1 of reduction CollatzConjecture.collatz_conjecture.R1.H2.R1.H3.R3.H3.R2.H2.R1
+-- Credit: @doncan-orozco
 -- Credit: @xterLeVrai
 
 theorem OMA.solution : OMA.R_CollatzConjecture_collatz_conjecture_R1_H2_R1_H3_R3_H3_R2_H2_R1.H1 := by
