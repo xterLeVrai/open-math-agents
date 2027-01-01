@@ -1,0 +1,6 @@
+import OMAReductions.R_Erdos10_erdos_10_variants_granville_soundararajan_odd_R3
+
+-- Step Erdos10.erdos_10.variants.granville_soundararajan_odd.R3.H1: direct alias of OMA.R_Erdos10_erdos_10_variants_granville_soundararajan_odd_R3.bounded_odd
+-- Credit: @xterLeVrai
+
+theorem OMA.solution : OMA.R_Erdos10_erdos_10_variants_granville_soundararajan_odd_R3.H1 := OMA.R_Erdos10_erdos_10_variants_granville_soundararajan_odd_R3.bounded_odd
